@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayNext | India</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PlayNext</div>
+        <nav>
+            <a href="#" class="active">Movies</a>
+            <a href="#">TV Shows</a>
+            <a href="#">My List</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>What to watch next?</h1>
+            <p>Curated Netflix recommendations for India based on IMDb scores.</p>
+        </div>
+
+        <div class="filters">
+            <select name="genre">
+                <option value="">All Genres</option>
+                <option value="Action">Action</option>
+                <option value="Drama">Drama</option>
+                <option value="Comedy">Comedy</option>
+            </select>
+            <select name="rating">
+                <option value="">Any Rating</option>
+                <option value="7">7+ Stars</option>
+                <option value="8">8+ Stars</option>
+                <option value="9">9+ Stars</option>
+            </select>
+        </div>
+
+        <div class="movie-grid">
+            <!-- Placeholder for content -->
+            <div class="empty-state">
+                <p>Catalog is loading... Please run ingestion.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
